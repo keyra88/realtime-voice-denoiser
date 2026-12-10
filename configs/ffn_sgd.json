@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "architecture": "ffn",
+  "epochs": 10,
+  "batch_size": 32,
+  "steps_per_epoch": 100,
+  "learning_rate": 0.01,
+  "hidden_sizes": [256, 128],
+  "context": {
+    "left": 5,
+    "right": 5
+  },
+  "stft": {
+    "n_fft": 512,
+    "hop_length": 128
+  },
+  "dropout": 0.0,
+  "weight_decay": 0.0,
+  "optimizer": "sgd",
+  "val_manifest": "artifacts/val_fixed/manifest.jsonl",
+  "noise": {
+    "families": ["white", "colored", "hum", "impulse"],
+    "weights": [0.25, 0.25, 0.25, 0.25],
+    "mix_prob": 0.3
+  },
+  "torch_threads": 4
+}

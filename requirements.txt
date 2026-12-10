@@ -1,0 +1,8 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+soundfile>=0.12,<1
+torch>=2.5,<3
+pystoi>=0.4,<1
+matplotlib>=3.8,<4
+pytest>=8,<10
+jupyter
